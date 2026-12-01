@@ -7,4 +7,5 @@ public interface ListaAPI<T> {
         public T remove(int pos);
         public boolean contem(T elemento );
         public int tamanho();
+
 }
