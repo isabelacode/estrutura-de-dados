@@ -1,4 +1,4 @@
-package aulas.testes;
+package aulas.testes.listas;
 
 import aulas.listas.ListaEncadeada;
 

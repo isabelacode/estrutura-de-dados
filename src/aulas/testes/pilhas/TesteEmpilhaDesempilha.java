@@ -1,9 +1,9 @@
-package aulas.pilhas.testes;
+package aulas.testes.pilhas;
 
 import aulas.pilhas.Pilha;
 import aulas.pilhas.PilhaAPI;
 
-public class TesteEmpiilhaDesempilha {
+public class TesteEmpilhaDesempilha {
     static void main() {
         PilhaAPI pilha = new Pilha();
         System.out.println(pilha.vazia());

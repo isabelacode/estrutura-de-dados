@@ -1,8 +1,8 @@
-package aulas.testes;
+package aulas.testes.listas;
 
 import aulas.listas.ListaEncadeada;
 
-public class TesteTamanhoListaEncadeada {
+public class TesteContemElementoListaEncadeada {
 
     public static void main(String[] args) {
         ListaEncadeada<String> lista = new ListaEncadeada<>();
@@ -10,10 +10,7 @@ public class TesteTamanhoListaEncadeada {
         lista.adiciona("Rafael");
         lista.adiciona("Paulo");
 
-        System.out.println(lista.tamanho());
-
-        lista.adiciona("Camila");
-
-        System.out.println(lista.tamanho());
+        System.out.println(lista.contem("Rafael"));
+        System.out.println(lista.contem("Camila"));
     }
 }
