@@ -1,0 +1,14 @@
+Exercícios 1)
+a) Dê uma lista das condições que um conjunto de nós deve satisfazer para ser considerado uma árvore binária.
+Um conjunto de nós é considerado uma árvore binária quando possui um único nó raiz, não apresenta ciclos e todos os nós
+estão conectados à raiz. Cada nó, exceto a raiz, possui apenas um nó pai e pode ter, no máximo, dois filhos: um à esquerda
+e outro à direita.
+Exercícios 2)
+a) Sequências de parênteses: As árvores binárias possuem uma relação com sequências bem-formadas de parênteses, pois cada
+abertura e fechamento de parênteses pode representar a organização hierárquica dos nós e das subárvores. Cada par de
+parênteses representa uma estrutura que pode conter outras estruturas dentro dela, respeitando a ordem e o balanceamento.
+
+b) Expressões aritméticas: As árvores binárias podem representar expressões aritméticas por meio de nós. Os nós internos
+representam os operadores matemáticos, como soma, subtração, multiplicação e divisão, enquanto as folhas representam os
+números ou variáveis. Cada operador possui dois filhos, que representam os operandos. Dessa forma, a árvore permite organizar
+ a expressão e respeitar a prioridade das operações e os parênteses.
